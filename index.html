@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Fertilizer Usage & Efficiency Analysis</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+    <h1>Fertilizer Usage & Efficiency Analysis</h1>
+
+    <div class="form-box">
+      <label>Farmland Area (Acres)</label>
+      <input type="number" id="area" placeholder="Enter area">
+
+      <label>Fertilizer Used (kg)</label>
+      <input type="number" id="fertilizer" placeholder="Enter fertilizer amount">
+
+      <label>Crop Yield (tons)</label>
+      <input type="number" id="yield" placeholder="Enter crop yield">
+
+      <button onclick="analyzeData()">Analyze</button>
+    </div>
+
+    <div class="result-box">
+      <h2>Analysis Result</h2>
+      <p id="usageResult">Fertilizer Usage: --</p>
+      <p id="efficiencyResult">Efficiency: --</p>
+      <p id="suggestionResult">Suggestion: --</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
